@@ -1,0 +1,140 @@
+<div align="center">
+
+# 🧮 Quant Foundation
+
+**The math behind quantitative finance, worked out in Python: calculus, linear algebra, probability and statistics.**
+
+[![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![SymPy](https://img.shields.io/badge/SymPy-3B5526?logo=sympy&logoColor=white)](https://www.sympy.org/)
+[![Conda](https://img.shields.io/badge/Conda-44A833?logo=anaconda&logoColor=white)](https://docs.conda.io/)
+[![Status](https://img.shields.io/badge/status-in_progress-orange)](#-roadmap)
+
+[Overview](#-overview) •
+[Why it's challenging](#-why-its-challenging) •
+[Roadmap](#-roadmap) •
+[Structure](#-structure) •
+[Getting started](#-getting-started)
+
+</div>
+
+---
+
+## 🔎 Overview
+
+This repository is my study of the **mathematical foundations of quantitative finance**. Each topic is turned into small Python scripts, using **SymPy** for symbolic math and checking results numerically, so the concepts are understood from first principles and not only applied through libraries.
+
+| | |
+|---|---|
+| **Field of study** | Calculus · Linear algebra · Probability · Statistics · Stochastic calculus |
+| **Tools** | Python · SymPy · Conda |
+| **Format** | Short, self-contained scripts, one concept per file |
+
+---
+
+## 🧠 Why it's challenging
+
+- **Theory before tools.** Pricing models, risk measures and portfolio optimization all rest on limits, derivatives, integrals, matrices and distributions. Applying them well means understanding where they come from.
+- **Symbolic vs. numeric.** SymPy gives exact answers (`limit(1/x, x, oo) = 0`), while real-world finance runs on floating-point approximations. Knowing when each approach applies, and where they disagree, is part of the work.
+- **From deterministic to stochastic.** Ordinary calculus is the bridge to **Itô calculus** and **stochastic differential equations**, the language of Black-Scholes and modern derivatives pricing.
+
+```mermaid
+mindmap
+  root((Quant<br/>Foundation))
+    Calculus
+      Limits
+      Derivatives
+      Integrals
+      Series
+      Optimization
+    Linear Algebra
+      Vectors & Matrices
+      Eigenvalues
+      Decompositions
+    Probability
+      Random variables
+      Distributions
+      Expectation & variance
+    Statistics
+      Estimation
+      Hypothesis testing
+      Regression
+    Stochastic Calculus
+      Brownian motion
+      Itô's lemma
+      SDEs
+```
+
+---
+
+## 🗺 Roadmap
+
+```mermaid
+flowchart LR
+    A[📐 Calculus] --> B[🔢 Linear<br/>algebra]
+    B --> C[🎲 Probability]
+    C --> D[📊 Statistics]
+    D --> E[🌊 Stochastic<br/>calculus]
+    E --> F[💹 Quant<br/>applications]
+```
+
+| # | Module | Topics | Status |
+|---|---|---|---|
+| 01 | [Calculus](math/calculus) | Limits, derivatives, integrals, Taylor series, optimization | 🚧 In progress |
+| 02 | Linear algebra | Matrices, eigenvalues, covariance matrices, PCA | ⏳ Planned |
+| 03 | Probability | Random variables, common distributions, moments | ⏳ Planned |
+| 04 | Statistics | Estimation, hypothesis testing, linear regression | ⏳ Planned |
+| 05 | Stochastic calculus | Brownian motion, Itô's lemma, geometric Brownian motion | ⏳ Planned |
+| 06 | Quant applications | Black-Scholes derivation, portfolio math, risk measures | ⏳ Planned |
+
+---
+
+## 🗂 Structure
+
+```text
+QuantFoundation/
+└── math/
+    └── calculus/
+        └── test.py      # Limits with SymPy: lim (1/x) as x → ∞
+```
+
+Example from the calculus module:
+
+```python
+from sympy import *
+
+x = symbols('x')
+f = 1 / x
+result = limit(f, x, oo)
+
+print(result)  # 0
+```
+
+---
+
+## 🚀 Getting started
+
+```bash
+git clone https://github.com/RobsonRamos/QuantFoundation.git
+cd QuantFoundation
+
+conda create -n quant python=3 sympy
+conda activate quant
+
+python math/calculus/test.py
+```
+
+---
+
+## 🔗 Related projects
+
+- [**PythonForFinance**](https://github.com/RobsonRamos/PythonForFinance): notebooks from NumPy basics to portfolio optimization, CAPM and algorithmic trading.
+- [**DerivativesSimulator**](https://github.com/RobsonRamos/DerivativesSimulator): option pricing with Black-Scholes, Black-76 and EWMA volatility.
+- [**SensitivityAnalysis**](https://github.com/RobsonRamos/SensitivityAnalysis): regression-based stress test of a gold miner's P/E against gold and copper prices.
+
+---
+
+<div align="center">
+
+Made with ☕ by [Robson Ramos](https://github.com/RobsonRamos) · Leave a ⭐ if you find it useful
+
+</div>
