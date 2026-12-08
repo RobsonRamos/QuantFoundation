@@ -98,8 +98,32 @@ If you intend to pursue **Financial Engineering** and **Quantitative Finance**, 
 
 ---
 
+## 5. 🎓 Study resources: MIT OpenCourseWare
+
+Free MIT courses (lecture videos, notes, problem sets with solutions, and exams) that follow the same path as this module.
+
+| Course | What it covers | Link |
+|---|---|---|
+| **18.01SC** Single Variable Calculus (Fall 2010) | 1. Differentiation · 2. Applications of differentiation · 3. The definite integral and its applications · 4. Techniques of integration · 5. Exploring the infinite (L'Hospital's rule, improper integrals, Taylor series) | [ocw.mit.edu](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/) |
+| **18.01** Calculus I (Fall 2020) | Same material as three MITx courses: Differentiation · Integration · Coordinate systems & infinite series | [ocw.mit.edu](https://ocw.mit.edu/courses/18-01-calculus-i-single-variable-calculus-fall-2020/) |
+| **18.02SC** Multivariable Calculus (Fall 2010) | 1. Vectors and matrices · 2. Partial derivatives · 3. Double and line integrals in the plane · 4. Triple and surface integrals in 3-space | [ocw.mit.edu](https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/) |
+| **RES.18-001** Calculus Open Textbook, Gilbert Strang | The full textbook (PDF), plus a study guide and an instructor's manual | [ocw.mit.edu](https://ocw.mit.edu/courses/res-18-001-calculus-fall-2023/) |
+
+**Where each notebook fits:**
+
+| Notebook | MIT OCW reference |
+|---|---|
+| [1. Number theory](1_number_theory.ipynb) · [2. Functions](2_functions.ipynb) · [3. Exponents](3_expoentes.ipynb) · [4. Logarithms](4_logarithms.ipynb) · [5. Euler's number and natural log](5_euler_natural_log.ipynb) | Precalculus review: Strang's *Calculus* textbook |
+| [6. Limits](6_limits.ipynb) | 18.01SC, Unit 1: Differentiation |
+| [7. Derivatives](7_derivatives.ipynb) | 18.01SC, Units 1–2: Differentiation and its applications |
+| [8. Partial derivatives](8_partial_derivatives.ipynb) | 18.02SC, Unit 2: Partial derivatives |
+| [9. Chain rule](9_chain_rule.ipynb) | 18.01SC, Unit 1 (single variable) · 18.02SC, Unit 2 (multivariable) |
+| [10. Integrals](10_integrals.ipynb) | 18.01SC, Units 3–4: The definite integral and techniques of integration |
+
+---
+
 <div align="center">
 
-**Next:** [Limits](limit.py) · [Derivatives](derivative.py)
+**Next:** [Limits](6_limits.ipynb) · [Derivatives](7_derivatives.ipynb)
 
 </div>
