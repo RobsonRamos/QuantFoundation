@@ -81,7 +81,7 @@ flowchart LR
 |---|---|---|---|
 | 01 | [Calculus](math/calculus) | Limits, derivatives, integrals, Taylor series, optimization | 🚧 In progress |
 | 02 | Linear algebra | Matrices, eigenvalues, covariance matrices, PCA | ⏳ Planned |
-| 03 | Probability | Random variables, common distributions, moments | ⏳ Planned |
+| 03 | [Probability](math/probability) | Joint and conditional probability, Bayes' theorem, random variables, distributions | 🚧 In progress |
 | 04 | Statistics | Estimation, hypothesis testing, linear regression | ⏳ Planned |
 | 05 | Stochastic calculus | Brownian motion, Itô's lemma, geometric Brownian motion | ⏳ Planned |
 | 06 | Quant applications | Black-Scholes derivation, portfolio math, risk measures | ⏳ Planned |
@@ -93,21 +93,43 @@ flowchart LR
 ```text
 QuantFoundation/
 └── math/
-    └── calculus/
-        └── test.py      # Limits with SymPy: lim (1/x) as x → ∞
+    ├── calculus/
+    │   ├── README.md                    # Module intro + MIT OpenCourseWare study guide
+    │   ├── 1_number_theory.ipynb        # Number sets: natural, whole, integer, rational, irrational
+    │   ├── 2_functions.ipynb            # Functions: charting, multiple inputs
+    │   ├── 3_expoentes.ipynb            # Exponent rules, exponential function graphs
+    │   ├── 4_logarithms.ipynb           # Logarithm properties, change of base, log graphs
+    │   ├── 5_euler_natural_log.ipynb    # Euler's number e, continuous compounding, ln
+    │   ├── 6_limits.ipynb               # Limits with SymPy
+    │   ├── 7_derivatives.ipynb          # Derivatives: limit definition, rules, SymPy
+    │   ├── 8_partial_derivatives.ipynb  # Partial derivatives
+    │   ├── 9_chain_rule.ipynb           # Chain rule
+    │   └── 10_integrals.ipynb           # Integrals: area under a curve, SymPy, limits
+    ├── linear_algebra/                  # planned
+    ├── probability/
+    │   ├── README.md                    # What probability is + quick reference
+    │   ├── 1_understanding.ipynb        # Probability applied to finance, odds, likelihood
+    │   ├── 2_joint_probability.ipynb    # AND, OR, independence, mutually exclusive
+    │   ├── 3_conditional_probability.ipynb  # GIVEN, multiplication rule, total probability
+    │   └── 4_bayes_theorem.ipynb        # Prior, likelihood, posterior, regime detection
+    ├── statistics/                      # planned
+    └── optimization/                    # planned
 ```
 
-Example from the calculus module:
+Each notebook explains a concept, then checks it with SymPy (exact, symbolic) and with plain Python (numeric). Example from [7_derivatives.ipynb](math/calculus/7_derivatives.ipynb):
 
 ```python
 from sympy import *
 
-x = symbols('x')
-f = 1 / x
-result = limit(f, x, oo)
+x, s = symbols('x s')
+f = x**2
 
-print(result)  # 0
+# formal definition of the derivative: slope between x and x + s, with s → 0
+slope_f = (f.subs(x, x + s) - f) / s
+print(limit(slope_f, s, 0))  # 2*x
 ```
+
+The calculus module follows MIT OpenCourseWare **18.01SC** (Single Variable Calculus) and **18.02SC** (Multivariable Calculus). See the [study guide](math/calculus/README.md#5--study-resources-mit-opencourseware).
 
 ---
 
@@ -117,10 +139,10 @@ print(result)  # 0
 git clone https://github.com/RobsonRamos/QuantFoundation.git
 cd QuantFoundation
 
-conda create -n quant python=3 sympy
-conda activate quant
+conda create -n quant-env python=3 sympy numpy pandas scipy matplotlib jupyterlab
+conda activate quant-env
 
-python math/calculus/test.py
+jupyter lab math/calculus
 ```
 
 ---
