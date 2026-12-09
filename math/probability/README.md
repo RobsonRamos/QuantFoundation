@@ -8,8 +8,9 @@ When you think of probability, what images come to mind? Perhaps you think of ga
 |---|---|---|
 | 1 | [Understanding probability](1_understanding.ipynb) | Probability in finance, probability scale, sample space and events (die), classical formula, complement rule, frequentist estimates from returns, law of large numbers, frequentist vs. Bayesian, likelihood, odds, win rate vs. expected value |
 | 2 | [Joint probability](2_joint_probability.ipynb) | Intersection (AND) with a die and a Venn diagram, contingency tables, independence, union (OR), mutually exclusive events |
-| 3 | [Conditional probability](3_conditional_probability.ipynb) | Conditional (GIVEN) as a smaller universe, multiplication rule, $P(A \mid B) \neq P(B \mid A)$, independence in depth, law of total probability with a probability tree |
-| 4 | [Bayes' Theorem](4_bayes_theorem.ipynb) | Prior, likelihood, evidence and posterior; false positives and the base rate fallacy; bull market detection; sequential updating |
+| 3 | [Conditional probability](3_conditional_probability.ipynb) | Conditional (GIVEN) as a smaller universe, multiplication rule, $P(A \mid B) \neq P(B \mid A)$, independence in depth, law of total probability with a probability tree, inverting a condition |
+| 4 | [Bayes' Theorem](4_bayes_theorem.ipynb) | Prior, likelihood, evidence and posterior step by step (market regime); false positives and the base rate fallacy; bull market detection; trusting a trading signal (recall vs. precision); sequential updating |
+| 5 | [Binomial distribution](5_binomial_distribution.ipynb) | Number of successes in $n$ independent trials, binomial coefficient, PMF and CDF, exactly / at least / at most, expected value $E(X) = np$, variance preview, is a backtest win rate just luck? |
 
 **Quick reference**
 
@@ -24,3 +25,5 @@ When you think of probability, what images come to mind? Perhaps you think of ga
 | Mutually exclusive events | $P(A \cap B) = 0$ |
 | Total probability | $P(A) = \sum_i P(A \mid B_i)\,P(B_i)$ |
 | Bayes' Theorem | $P(A \mid B) = \dfrac{P(B \mid A)\,P(A)}{P(B)}$ |
+| Binomial | $P(X = k) = \binom{n}{k} p^k (1 - p)^{n-k}$ |
+| Binomial mean and variance | $E(X) = np$, $\text{Var}(X) = np(1-p)$ |

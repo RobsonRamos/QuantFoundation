@@ -81,7 +81,7 @@ flowchart LR
 |---|---|---|---|
 | 01 | [Calculus](math/calculus) | Limits, derivatives, integrals, Taylor series, optimization | 🚧 In progress |
 | 02 | Linear algebra | Matrices, eigenvalues, covariance matrices, PCA | ⏳ Planned |
-| 03 | [Probability](math/probability) | Joint and conditional probability, Bayes' theorem, random variables, distributions | 🚧 In progress |
+| 03 | [Probability](math/probability) | Joint and conditional probability, Bayes' theorem, binomial distribution, random variables | 🚧 In progress |
 | 04 | Statistics | Estimation, hypothesis testing, linear regression | ⏳ Planned |
 | 05 | Stochastic calculus | Brownian motion, Itô's lemma, geometric Brownian motion | ⏳ Planned |
 | 06 | Quant applications | Black-Scholes derivation, portfolio math, risk measures | ⏳ Planned |
@@ -111,7 +111,8 @@ QuantFoundation/
     │   ├── 1_understanding.ipynb        # Probability applied to finance, odds, likelihood
     │   ├── 2_joint_probability.ipynb    # AND, OR, independence, mutually exclusive
     │   ├── 3_conditional_probability.ipynb  # GIVEN, multiplication rule, total probability
-    │   └── 4_bayes_theorem.ipynb        # Prior, likelihood, posterior, regime detection
+    │   ├── 4_bayes_theorem.ipynb        # Prior, likelihood, posterior, regime detection
+    │   └── 5_binomial_distribution.ipynb  # Wins in n trades, is a backtest result luck?
     ├── statistics/                      # planned
     └── optimization/                    # planned
 ```
