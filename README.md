@@ -81,7 +81,7 @@ flowchart LR
 |---|---|---|---|
 | 01 | [Calculus](math/calculus) | Limits, derivatives, integrals, Taylor series, optimization | 🚧 In progress |
 | 02 | Linear algebra | Matrices, eigenvalues, covariance matrices, PCA | ⏳ Planned |
-| 03 | [Probability](math/probability) | Joint and conditional probability, Bayes' theorem, binomial distribution, expected value, variance and standard deviation, CDF, quantiles and VaR | 🚧 In progress |
+| 03 | [Probability](math/probability) | Joint and conditional probability, Bayes' theorem, binomial distribution, expected value, variance and standard deviation, CDF, quantiles and VaR, Bernoulli distribution | 🚧 In progress |
 | 04 | Statistics | Estimation, hypothesis testing, linear regression | ⏳ Planned |
 | 05 | Stochastic calculus | Brownian motion, Itô's lemma, geometric Brownian motion | ⏳ Planned |
 | 06 | Quant applications | Black-Scholes derivation, portfolio math, risk measures | ⏳ Planned |
@@ -114,7 +114,8 @@ QuantFoundation/
     │   ├── 4_bayes_theorem.ipynb        # Prior, likelihood, posterior, regime detection
     │   ├── 5_binomial_distribution.ipynb  # Wins in n trades, is a backtest result luck?
     │   ├── 6_variance_and_standard_deviation.ipynb  # Spread, 68-95-99.7 rule, volatility as risk
-    │   └── 7_distributions_cdf_quantiles.ipynb  # PMF vs PDF, CDF, percentiles, Value at Risk
+    │   ├── 7_distributions_cdf_quantiles.ipynb  # PMF vs PDF, CDF, percentiles, Value at Risk
+    │   └── 8_bernoulli_distribution.ipynb  # One trade as 0/1, E[X] = p, Var = p(1-p)
     ├── statistics/                      # planned
     └── optimization/                    # planned
 ```

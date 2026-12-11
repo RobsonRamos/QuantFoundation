@@ -13,6 +13,7 @@ When you think of probability, what images come to mind? Perhaps you think of ga
 | 5 | [Binomial distribution](5_binomial_distribution.ipynb) | Number of successes in $n$ independent trials, binomial coefficient, PMF and CDF, exactly / at least / at most, expected value $E(X) = np$, variance preview, is a backtest win rate just luck? |
 | 6 | [Expected value, variance and standard deviation](6_variance_and_standard_deviation.ipynb) | Airline no-shows (binomial recap), variance as spread around the mean, $np(1-p)$ and why $p = 0.5$ varies most, standard deviation, the 68-95-99.7 rule, same return with different volatility |
 | 7 | [Distributions, the CDF and quantiles](7_distributions_cdf_quantiles.ipynb) | Discrete vs. continuous variables, PMF vs. PDF, why $P(X = x) = 0$ for continuous variables, the CDF and its link to the PDF, quantiles as the inverse CDF, parametric Value at Risk (VaR) |
+| 8 | [Bernoulli distribution](8_bernoulli_distribution.ipynb) | One trial with two outcomes (a single trade), the parameter $p$, PMF $p^x(1-p)^{1-x}$, $E[X] = p$, $\text{Var}(X) = p(1-p)$ via $X^2 = X$, win rate as the mean of 0/1 outcomes, binomial as a sum of Bernoullis, why a 0/1 outcome ignores trade size |
 
 **Quick reference**
 
@@ -33,3 +34,4 @@ When you think of probability, what images come to mind? Perhaps you think of ga
 | CDF | $F(x) = P(X \le x) = \int_{-\infty}^{x} f(t)\,dt$ |
 | Quantile | $Q(p) = F^{-1}(p)$, normal: $Q(p) = \mu + z_p\,\sigma$ |
 | Parametric VaR (95%) | $\text{VaR} = -(\mu + z_{0.05}\,\sigma)$, $z_{0.05} \approx -1.645$ |
+| Bernoulli | $P(X = x) = p^x (1-p)^{1-x}$, $E[X] = p$, $\text{Var}(X) = p(1-p)$ |
